@@ -1,0 +1,8 @@
+{
+  "name": "amardokan",
+  "description": "An all-in-one Bengali e-commerce platform with catalog, cart, wishlist, local payment gateways (bKash, Nagad, Rocket, COD), customer dashboard, live AI assistant, and admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
